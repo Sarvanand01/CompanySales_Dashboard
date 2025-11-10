@@ -1,2 +1,2 @@
 # CompanySales_Dashboard
-Sales Analytics Dashboard — Power BI
+I developed an interactive Power BI sales dashboard to analyze business performance across customers, products, regions, and operations. The report highlights essential KPIs such as total sales, total orders, customer count, and average order value, along with monthly sales trends. It provides granular insights into product-wise revenue, customer segments, top customers, delivery performance, payment methods, and category profitability. Visual comparisons help identify high-value segments, regional strengths, and fulfillment bottlenecks. This dashboard empowers stakeholders with data-driven insights to optimize sales strategy, enhance customer targeting, and improve operational efficiency.
